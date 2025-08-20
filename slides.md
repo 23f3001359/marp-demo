@@ -3,6 +3,7 @@ marp: true
 title: 23f3001359@ds.study.iitm.ac.in
 author: Mohd Ayan
 paginate: true
+theme: default
 ---
 <style>
 section {
